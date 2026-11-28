@@ -1,0 +1,2529 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/allanglen/c172-flight-sim-panel",
+ "commit": "17f9f37cb438d3cb35671f9bfa2521d6c14e92d8",
+ "tree": "6c01943e7b4d410039ee5e1c827e98dc3917870a",
+ "commit_date": "2018-07-13T14:16:39Z",
+ "files": [
+  {
+   "path": ".gitignore",
+   "bytes": 8,
+   "git_blob_sha": "bda4ad91a277dc2ef405a01ca3000602b8fa306c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2dd65e13a4410d7b61bf32bdb4a1e716f218b6aa8c8c492199acdb86b3b67374"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 10777,
+   "git_blob_sha": "10ad92c50ce313eaf3707355866bd71b01706a43",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d7cd4ae990030b949e5b0ded54bbae86a01d139e2c9d8999662c095e65a4109"
+  },
+  {
+   "path": "README.md",
+   "bytes": 1835,
+   "git_blob_sha": "877a62ff9a2311d145fbb8264139c8b49dfd847c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f87eb932c445d0d4805070d6e8cfd5151bde9eb694d50e427fc0c98dd474c1b"
+  },
+  {
+   "path": "docker-compose.yml",
+   "bytes": 935,
+   "git_blob_sha": "2aa6cbb5e5b857ee903a337231872bcaa5585af2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "13a623a442296ba1adfe2035d8a4dc51027f3b965b5f94a8ed8b2441366dd043"
+  },
+  {
+   "path": "docs/.gitignore",
+   "bytes": 56,
+   "git_blob_sha": "c1e07e87dbf6868a69780fe4c807c56ee4aead5e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "711d301fb2f06752792953649d4b96696bcba960ecca78d701c28f4dc7e9a2e3"
+  },
+  {
+   "path": "docs/CNAME",
+   "bytes": 26,
+   "git_blob_sha": "c8ee518a04b58efeb417a5b3f3fe9101c02f3728",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "46d64c0e7136bcc750d75fdb9b0e16b76f1a46b12e3666d1ad21c019be31f7e4"
+  },
+  {
+   "path": "docs/Gemfile",
+   "bytes": 1234,
+   "git_blob_sha": "51ff5718812e982c3d323705910e7be79ed8a1ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e6599fedff95d1f1d31f6b4925ecc8718919b022fdc53c35caf934ecd27566d"
+  },
+  {
+   "path": "docs/_config.dev.yml",
+   "bytes": 399,
+   "git_blob_sha": "1a629a0924e6efc5879ee065793e4543d1d757ed",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1606b352c3b3ce8f01eee38fe6e55fa05a2693590812e30bd586da286459de9c"
+  },
+  {
+   "path": "docs/_config.yml",
+   "bytes": 1771,
+   "git_blob_sha": "45b867cb06ac46c29776962a001ecc66deaee29e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c9402a144debef23f739f4ccc526cb0704e213c06516089d4f1eeb955b7060e"
+  },
+  {
+   "path": "docs/_data/navigation.yml",
+   "bytes": 1427,
+   "git_blob_sha": "d4649aeeaf8b56fd3d86fab05a57f6a57b015c83",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cd0028282388fca5075f89aec841373cd0c3df3f182b525fd7b6b51273090e2f"
+  },
+  {
+   "path": "docs/_data/parts/bendix-king-kt76c.yml",
+   "bytes": 2224,
+   "git_blob_sha": "23d3a31faecbdf4fee88b8ca2f60921c70081b33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43896e3c47c30cc5d608f5d34142cc21f0c8416cd7d81b11506d6070b24f09e2"
+  },
+  {
+   "path": "docs/_data/parts/common.yml",
+   "bytes": 937,
+   "git_blob_sha": "d265845f0b19e1ef0c3f608d3cefcd15537a7750",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1939206fcfbe17401699486e37228f965345eb5cff7f42d8b6c5f55a0df40d3e"
+  },
+  {
+   "path": "docs/_data/parts/flap-control-panel.yml",
+   "bytes": 2235,
+   "git_blob_sha": "c4f3db32afb23b4eb236362101ddb51bd497449d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "825c48bd3a7629bf05f7106fc6826c1f0ed90fbecb6d94f0d498ea9bad6c4136"
+  },
+  {
+   "path": "docs/_data/parts/garmin-gns-430.yml",
+   "bytes": 2449,
+   "git_blob_sha": "2c72efabdfaf99f99a82c387eadc38eecdb1eb0f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "13809b8ef23b04a737640aa0c60bf9e3f4a9bf9a48b4808ebe1200f3dedb2a33"
+  },
+  {
+   "path": "docs/_data/parts/garmin-gns-530.yml",
+   "bytes": 2571,
+   "git_blob_sha": "aad01a957ce3f6457eb719f9477d19e8aba29e7c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71ac64699354b13394eeabb67140b8de1ac2c073493e0f5d887ba5c8812cd1cf"
+  },
+  {
+   "path": "docs/_data/parts/instrument-panel.yml",
+   "bytes": 2238,
+   "git_blob_sha": "c1a9a2cb5c5b64d8ade36d82e57f5087806b4060",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f1e0d38dab6e6151c5be4c8ac97bbd6125ae9cbd8c5f1dc3b32dbbfe91fdb8ca"
+  },
+  {
+   "path": "docs/_data/parts/key-switch.yml",
+   "bytes": 1159,
+   "git_blob_sha": "07b4373e435fefa09077476e01998538f99c1280",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6e930387680403ed8a33be2ea841ccfada4cb1353af4251c7b0f8ac6c34c0d1d"
+  },
+  {
+   "path": "docs/_data/parts/switch-panel.yml",
+   "bytes": 1374,
+   "git_blob_sha": "3d3c03786fbfec62a3a3fdd4c459008c4be90250",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d4b360336522c6b4d94598d19ed36246d021a4aec8c4e855e857c139e7788b7"
+  },
+  {
+   "path": "docs/_data/parts/throttle-mixture-panel.yml",
+   "bytes": 1262,
+   "git_blob_sha": "8fa90eea7fb1313e7620d58b9dcd8a817bed1784",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f578b6f9fcaaab7255c58920eaa494065ca8706b8d6ee256868bf6a607a99b25"
+  },
+  {
+   "path": "docs/_docs/00-overview/00-index.md",
+   "bytes": 1587,
+   "git_blob_sha": "354d203c54bd6bbd5358201a8392eaffb93dc1a9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "648001d662609a02b3aa5a6045219c447cc2d8b2e9592139eb15e569efc3b3b7"
+  },
+  {
+   "path": "docs/_docs/01-components/01-frame.md",
+   "bytes": 1260,
+   "git_blob_sha": "0a4aaedf1595c6ffcd01982ea826b8d27a1fc6a2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "974e585399d18f6ed5c843cc6d13e1600806b2d0dafa18768dbe6e437d776814"
+  },
+  {
+   "path": "docs/_docs/01-components/02-instrument-panel.md",
+   "bytes": 5592,
+   "git_blob_sha": "4cfab418ee200e14c3921fbe885d90054a71a820",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "63ffee0bfb46442b5335a0f2388454495f2fd2064da31860bc2ba08ea3d03ae8"
+  },
+  {
+   "path": "docs/_docs/01-components/03-switch-panel.md",
+   "bytes": 2193,
+   "git_blob_sha": "de0a9f667a743c0d475e366f56c277429ae97169",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "23864c719eb7e2ae1e3ac1443cd22640941649a555b334df2e7c23f9a31e50b4"
+  },
+  {
+   "path": "docs/_docs/01-components/04-key-switch.md",
+   "bytes": 2126,
+   "git_blob_sha": "e3267bac54751a48a644fe7bee17b35f4f80eb4c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9323da675998fae53c6481c6869bd53279d5122c9db464bb9f2afa09e742cf5b"
+  },
+  {
+   "path": "docs/_docs/01-components/05-throttle-mixture-panel.md",
+   "bytes": 2055,
+   "git_blob_sha": "aff7e5a9a2843edf7d0a57835e24424649462743",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "62040dbb3705ead1cd04e32820752d98d3201b3e086c6ce7add11cbdcb1bda8f"
+  },
+  {
+   "path": "docs/_docs/01-components/06-flap-control-panel.md",
+   "bytes": 4282,
+   "git_blob_sha": "52b4d6b59655ddc4278890d590e9b96c9766d6f1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dd044bb50d48152c2ac7012e8570c935462243a6aaf1d8664a2ce22719cb449e"
+  },
+  {
+   "path": "docs/_docs/01-components/07-trim-wheel.md",
+   "bytes": 587,
+   "git_blob_sha": "b3c5bc42820cb75c927acaf2a4226edfa014c2fc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "442e2d92631ef42d38e4e81987e36fdf713fb72b5764923445c524b00de35e07"
+  },
+  {
+   "path": "docs/_docs/01-components/08-parking-brake.md",
+   "bytes": 105,
+   "git_blob_sha": "dbec9cf51d236a92b3f344ca9b2681d41d9e16d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82faae5bd84202016e282b8946e7dd85025813b59a43037593ceb11286990d2e"
+  },
+  {
+   "path": "docs/_docs/01-components/09-rudder-pedals.md",
+   "bytes": 1386,
+   "git_blob_sha": "8cc0f7df4be4c98e31d22dac79ec39862eae9870",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1c678b4ea2a8c9d21a0045b56fdbc2f1fb9d1e4141ec734ea8448acb8acce9e"
+  },
+  {
+   "path": "docs/_docs/01-components/10-yoke-mount.md",
+   "bytes": 96,
+   "git_blob_sha": "033043fe962f75bd4df3b048c495351c381e5f30",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8a61e7fc13616b79efab2ebd48e16186b337a5322e299f7f03e15a2d2687587a"
+  },
+  {
+   "path": "docs/_docs/02-avionics/00-index.md",
+   "bytes": 886,
+   "git_blob_sha": "580e46ba40232a7bcda744c0c618deea66386710",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e78ab89cec4eca3ceb4b4c948d987e285dfcb29d63582bc530d96fa182fde428"
+  },
+  {
+   "path": "docs/_docs/02-avionics/01-garmin-gma-340.md",
+   "bytes": 106,
+   "git_blob_sha": "e85adfd146da54595e161888de84f7bf77120f66",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8e566eb8c3109b9464813c8a2ab4a63c788fb15b39959053f5026d7b1197f7c9"
+  },
+  {
+   "path": "docs/_docs/02-avionics/02-garmin-gns-530.md",
+   "bytes": 4659,
+   "git_blob_sha": "48892d45872012b28e9d2aa7e971b10149d69f2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4ffdea9a998731a0c871f461e6b39b9cd1de009a92d0a49401abc2efac2e334f"
+  },
+  {
+   "path": "docs/_docs/02-avionics/03-garmin-gns-430.md",
+   "bytes": 4167,
+   "git_blob_sha": "7cac6b12ea3a5a54caff91a64ba48115b3f6387e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b9a8e3d5dc729b032a4e8d9848b31d53459845ea825fdd7df910bb33179d8378"
+  },
+  {
+   "path": "docs/_docs/02-avionics/04-bendix-king-kt-76c.md",
+   "bytes": 4330,
+   "git_blob_sha": "7d386063cb067265e56990b1ace0ad48b54d7849",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "04c2d9fad4db7b99de4837a98f45bb128b68cc94b1132242cb6399086c132c00"
+  },
+  {
+   "path": "docs/_docs/02-avionics/05-s-tec-55x.md",
+   "bytes": 109,
+   "git_blob_sha": "af653c978dbf59fb70cb28e01ab790fcf9c92d76",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bee973a62375be4c8be635b862e7655a4bcbfc1fda78acd50702e47bab0c67ad"
+  },
+  {
+   "path": "docs/_docs/03-io/00-index.md",
+   "bytes": 92,
+   "git_blob_sha": "bab5b3a9f23ad0b45a9d2d59cfb37cf027218cce",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3047eedda45cec9008f60088a88c7e08dd0daa8e9c3c9004a2d71482efc43c10"
+  },
+  {
+   "path": "docs/_docs/03-io/01-ardsimx.md",
+   "bytes": 579,
+   "git_blob_sha": "d604b6170d6812b3d966815ace3e36d5bd2a3f55",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c6c8fd12bdf13a4422a3801d52477ffba13d0e363df55cc89152ab76ff45083"
+  },
+  {
+   "path": "docs/_includes/footer.html",
+   "bytes": 1927,
+   "git_blob_sha": "4df3e054fd73bdcaf8cf4e8e745af872c04b924a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b9908a2f806c28675cab70acf5fb81ceb9ecdbdd4aaa341bc545d287c644eab0"
+  },
+  {
+   "path": "docs/_includes/footer/custom.html",
+   "bytes": 202,
+   "git_blob_sha": "1ae166b8e6d3d9041f2c83ffe880eb5aa3bf1ca0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8355747dcb1845c4d0cf707748739237e10aa8cf3cbe7b548c246151c672bc66"
+  },
+  {
+   "path": "docs/_includes/head/custom.html",
+   "bytes": 93,
+   "git_blob_sha": "5e81f0560117ee52adf1f25bd3305ea837a078ae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "641249c104f5dd423f7a8d0783ca8c638c7a7002a57b59a3b2ba6648dc0b30a3"
+  },
+  {
+   "path": "docs/_includes/image.html",
+   "bytes": 398,
+   "git_blob_sha": "98d3689b4e1cf2fab11fd978c5d366db07e1ce41",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "404f2c7ecf8bcdd7a874583e284bbf1eb012d1e6cdb069c791dd3028ea2125ce"
+  },
+  {
+   "path": "docs/_includes/part.html",
+   "bytes": 181,
+   "git_blob_sha": "9e77f87491f951e00d54958e1a1d34a131c1f702",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "68a3ceab58b04f10eaacad1c99c94153057380ab7df2e4220b60623958408700"
+  },
+  {
+   "path": "docs/_includes/parts.html",
+   "bytes": 880,
+   "git_blob_sha": "dbbaaa1913f487a6d82dfc4ecce5397afbd596e2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "de23490216b8ae1f4afb27bf5bd64766023194fc57eeb79c1870fd430faadc04"
+  },
+  {
+   "path": "docs/_includes/stl.html",
+   "bytes": 469,
+   "git_blob_sha": "4910e89bcc9d56b5aba0519437fe08f2aa22feac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fc0187ac2f73c1c774f890b4a7cd1d72842c95dce58b2662f497fd4f9fa92055"
+  },
+  {
+   "path": "docs/_includes/svg.html",
+   "bytes": 384,
+   "git_blob_sha": "568c6a1ee87c88629cbbed14f48d74e94dbd7a90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "97fdc34795b944c890d60281c5566f84f47048bf015c55f240183e3ca50156a6"
+  },
+  {
+   "path": "docs/_layouts/default.html",
+   "bytes": 1746,
+   "git_blob_sha": "a6874a1af34b74e77a43adbb39b653a04e04a5b2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2310bae893d58f407ae0a321b1889b75e5eff858111fae9588ed4a1dab93ece9"
+  },
+  {
+   "path": "docs/_pages/404.html",
+   "bytes": 428,
+   "git_blob_sha": "8715ee85165112b0117695161ecd1c678ff5a9f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2702b6a97dda5474488968b7d66788352e4c9f2d5aae49193bb2751f24c29db"
+  },
+  {
+   "path": "docs/_pages/home.md",
+   "bytes": 2570,
+   "git_blob_sha": "e34555b502377a11e959f748db1399a4d5f50939",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b940276b4df448c3bfdd2650d91a5f10bf5caebb79581126fb93791defc6452"
+  },
+  {
+   "path": "docs/_pages/links.md",
+   "bytes": 851,
+   "git_blob_sha": "13162adf683f5a8735d277908567c0f610190ecb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90ce7b0a9140b375de6c5af26874c26a6ab22669d15c9eca4779d261f486443f"
+  },
+  {
+   "path": "docs/assets/css/main.scss",
+   "bytes": 595,
+   "git_blob_sha": "cfa1d84582edd080beb318834a133ea113f5c1e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fdbf95759cde4407706b90c2efe3da9e42332e5486b463220598656b313f192f"
+  },
+  {
+   "path": "docs/assets/images/ardsimx/arduino_wiring.jpg",
+   "bytes": 1632425,
+   "git_blob_sha": "e8ea383fc5b9f2994ffeb3a87b3482a3b73f3022",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ce81623dacee05dfd970e1192c029e85799e5de0fbaefb16589022f5a9448073"
+  },
+  {
+   "path": "docs/assets/images/avionics/avionics.jpg",
+   "bytes": 4391869,
+   "git_blob_sha": "84a5607bc0df10865fe86a0dff0214528d621e66",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5770ec080976e70fd0799b58f47b978d735fa4f380c2bbbe9494ab53ec90b280"
+  },
+  {
+   "path": "docs/assets/images/avionics/avionics_view.jpg",
+   "bytes": 3555043,
+   "git_blob_sha": "c35ed784eb6c756741385c0a5ad9010604ca31bf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "709eeff50fac697bc5cf7a1e25ca9a38083d3ec138f3716a1f3923b3b462dc82"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_assembled.jpg",
+   "bytes": 2595281,
+   "git_blob_sha": "82b2bcfb62eba66feff3a9c40ae3492a36e57896",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6717cf7545dbcecf45d788a59484c21fccc5e2418fd41de7a06fefc0159d3411"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_assembly.jpg",
+   "bytes": 2794635,
+   "git_blob_sha": "37368d7d2918f1b22489a53e2d47c19b894b072c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b24bc62aee35efc44e6cacf6b68b63067a349e7d971a9933af0faaaf55e332ac"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_display.jpg",
+   "bytes": 3385230,
+   "git_blob_sha": "97bb3647e446ccf72ee11c2ade20049cecf13bed",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9e0e93d35a28fb0ee6f09900a2b654e35fc885face7b8f9a7b369b64da5fa8c"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_display_bezel.jpg",
+   "bytes": 3327681,
+   "git_blob_sha": "ad89e6af2d907f9a2c6fc198c943e84d05288eb3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28b7eb61edce4196f021ed9c53a63a3a1ad50c6794597a87a8869b6205cb05c4"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_faceplate.jpg",
+   "bytes": 808068,
+   "git_blob_sha": "ee419934305528220af4c43df139d4b7a34a7cf5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "84be4d5f4e809ab5d50d4dd4a7690543977b3ef4d4d0a4e0375dfc7942035ee5"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_layers.jpg",
+   "bytes": 3190883,
+   "git_blob_sha": "f0defc941f8f83585cc7916e9f90d6ad039c8d46",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e31d5bea8163dd3c9a0e72e8654de16b9ebb6820a817cd1eb2b9c97ebab456eb"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_mode_switch.jpg",
+   "bytes": 1089647,
+   "git_blob_sha": "b08f2f5eb7bf0fe394783cf6f11513380d063f77",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dd379855825a0fe16f5d5c48a99115f7f85b8ff615a3de51ad1a60c132c11d1"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_mounted.jpg",
+   "bytes": 1262561,
+   "git_blob_sha": "763f457244d22eb744e8edb17af30ceca0032ea0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2dd781bcf75fc296d8508e70867b8aaccff89578d74c0be41945f9541c3b83cd"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_mounted_on.jpg",
+   "bytes": 1731865,
+   "git_blob_sha": "d4fb8729a78037227e3693b15f729d0214f67871",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "99516b23dadc5ce8186159462c4f68b51e971b1edf8ae8b6ec42db30164412c5"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_rear.jpg",
+   "bytes": 1568016,
+   "git_blob_sha": "6b6834115303a9ff10657913d82e1e82313b6158",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "edb171a8f9f5483c71aa3d8ff6b485bfb2cb9d809c62d7de975bf02b1d1edbce"
+  },
+  {
+   "path": "docs/assets/images/bendix-king-kt76c/bendix_king_kt76c_side.jpg",
+   "bytes": 2815917,
+   "git_blob_sha": "a27f6b1deeca45ce60c282587891c49a5cc6ad02",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "30a5272f7544f99ea8b4536b2d6b08325d099cd54878c9bc86809b7381de50b1"
+  },
+  {
+   "path": "docs/assets/images/docs/dusk.jpg",
+   "bytes": 1776433,
+   "git_blob_sha": "210250d5397846715d0c6f6b6177c8ad3d69284d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3bfce081ab92a4c6d490f5dfc4b01916ac8a674d7063520b7d45291c8cd0b91e"
+  },
+  {
+   "path": "docs/assets/images/docs/panel_close.jpg",
+   "bytes": 3602880,
+   "git_blob_sha": "ec8346b5cf0610a88a66ccf5d57d00495c11af38",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2e26b84f508fc1e27ad0f18317cd7d724d631ef6dc45090dbb8f647849f44f43"
+  },
+  {
+   "path": "docs/assets/images/docs/status.jpg",
+   "bytes": 2827951,
+   "git_blob_sha": "20cec99ecdbe522b33ed696828ad929caabaff65",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7faf6d1ac6c01c74daca92043bdca4212ab838ffc5844f63e86c8dd5964578f3"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/flap_faceplate.jpg",
+   "bytes": 1325980,
+   "git_blob_sha": "ab89600eb416143acd1681088740af980bb15c93",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e301a033a0d9d88674f2f553b3024c481be72a2ebf377afd593af987b546cd1"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/flap_lever_mount.jpg",
+   "bytes": 920517,
+   "git_blob_sha": "5ef0b8bc6bc72b3bf56ae6c96a982c57053ceb11",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2ad8a4b46498ea46a2e993b6704c8bdd2494d4f3ad0df757fe908d1bf82a03b0"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/flap_lever_mount_rear.jpg",
+   "bytes": 2958471,
+   "git_blob_sha": "a559d48ec2951e94f344aca7f7166172b130209c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f343867beefbec1f3c1c2ee1c6006ed1c2f48f4a807b212257e509bae201459e"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/flaps_frame.jpg",
+   "bytes": 3053021,
+   "git_blob_sha": "6a4fd50c0203889c99b67e1d5fc94cde7d5b516b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c0328b77986bd45ed646e6606d152227d2e11fd8ae50060401fa845c1d83609f"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/flaps_panel.jpg",
+   "bytes": 2045799,
+   "git_blob_sha": "2b6cd11ba1b64287ea179f98303afc346c38e644",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dab88d412e896c35a84ce2bbde3409292fda363a4ee0e9ec4017eb604681932f"
+  },
+  {
+   "path": "docs/assets/images/flap-control-panel/frame_mounting_bracket.jpg",
+   "bytes": 2858769,
+   "git_blob_sha": "0027261a2247ecc1f21fd2d92cb1518effff4294",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6dc619cbb2ffbc881cab97c3129e59cad2a162d85b5864a82335c35bbcb0d37a"
+  },
+  {
+   "path": "docs/assets/images/frame/frame.jpg",
+   "bytes": 3085616,
+   "git_blob_sha": "5d20390c52ffcfaa59cfbe4a8b579a6c4312b919",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4b973ee53604fc51e206e1e1ab73d30bfed2c978945244454e5b7b963f760de"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/display_rear.jpg",
+   "bytes": 2155712,
+   "git_blob_sha": "7c828904b1d8b6f878fb6471cfc4c66a0a4619b9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66fbf9180411c7dc04517b0d40611b1c06195f3ad93284d526df0ff208464f18"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/frame_mount.jpg",
+   "bytes": 1938730,
+   "git_blob_sha": "12d5b66f00c915f9db18f2d08bc37acd96ac5d8b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "01c1112d4b2761ec43f3f96e8ca5b1c3ea13ed6c1573debf7a2bd2447d97adeb"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/garmin_gns_430.jpg",
+   "bytes": 1608985,
+   "git_blob_sha": "f0d54e75e72f39e928c9056c91d259e9d7067d28",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "038a9c239e05db88fbc75d467fe020d612fcd4fe024c2a061bd8e6b0474c427a"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/garmin_gns_430_face.jpg",
+   "bytes": 1801204,
+   "git_blob_sha": "c761551f6aaccbabbdf65e46c913698db01743a2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a575ef09703735e102854cf224af1e6603feb8b331388661d309a9153f3ceed3"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/garmin_gns_430_map.jpg",
+   "bytes": 1511386,
+   "git_blob_sha": "4df50a9dd897e66c381212bb5c6c14cc64c93298",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "62bf5d7e261768ca03007639c392ce9930ff90f9d45b8dca04e90684fb0c7ebb"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/garmin_gns_430_mounted.jpg",
+   "bytes": 3207472,
+   "git_blob_sha": "12760c72ad01edb2907716d89f7e45c363b33432",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5637f1faaa53cbb1acdf5187568e0ad630ac5a5be20d055f3f6318f08850292d"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/garmin_gns_430_mounted_stack.jpg",
+   "bytes": 2167497,
+   "git_blob_sha": "eaf0af635aa33e3bd6d08933f6eea075835f42bc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10acdf8b55745027c9370638ddfc48e3b8c7b73fde2ac658d21dc1b343d9e2bb"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/hardware_mount.jpg",
+   "bytes": 1245766,
+   "git_blob_sha": "26d4a0b03f8a6a4115a8d9eab7b26563b951f571",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "81cac1044a2cbe7c818c4f60ec09caab8740c19e643ae71e773d21b89770a89e"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-430/knob.jpg",
+   "bytes": 1052575,
+   "git_blob_sha": "cbcc94ca5d0a6a9d2245a03bed7cdab93232c101",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c93c81c92034764d64dbbd4dce2122f062ee946f6e412782900a070ba11e0f10"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/assembly_rear.jpg",
+   "bytes": 1796284,
+   "git_blob_sha": "b9a582e1da97a89c9a56c4a65ebf09eb74ff5f65",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72eae4720ba904541adfdcffa8135ec90353b7bf7042ca1223f547b4cf77056c"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/electronics_mount.jpg",
+   "bytes": 2115409,
+   "git_blob_sha": "ad124c8135a586c9d62784e7e3b4d5f095aef447",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "090f68356d1086f474845beb5b7c23cdb1f011a1edbcfc10eb26e2ec0cc0ce04"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/electronics_mount_zoom.jpg",
+   "bytes": 2295355,
+   "git_blob_sha": "3d2c4636b825ee015989e46f85eb99facafc3071",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "da58d5cedd79df7383ece802e2241d4ea4324d613085c08bb3f827cf21548883"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/frame_mount_left.jpg",
+   "bytes": 1826500,
+   "git_blob_sha": "7845a2eeacb1e222530b83656583a590a9e2f14b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d38a386084f8a2d8834dd6f093432855651fb41a423e4957b916ac9852057a91"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_airports.jpg",
+   "bytes": 2047036,
+   "git_blob_sha": "c222853957f81bef3e5355628d89ba545a254017",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "56a8331c66bbfb152775328a43164318cf6cc094f28444f2360965e802f89b49"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_bezel.jpg",
+   "bytes": 3008279,
+   "git_blob_sha": "19a00a1b3dc7f43b73221edd0522b3d831381343",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d78a9f7449efa270641e027ba8c3b60cb35ed97690e31d86f6af37112328fce6"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_map.jpg",
+   "bytes": 1941406,
+   "git_blob_sha": "e85eb1db71fd17fd248bc6d4a25863b7de43363e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0b2c85d28a83a37b5c7fc1fbd1d50ee9294612d2353598f45559d6c599b4662"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_mounted.jpg",
+   "bytes": 3257125,
+   "git_blob_sha": "7546d71f67c07790e05f410eaf825a89238761c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d68c13be5610bc71c06e53fccc5aea5db94d54fe2067ee36a2facbe8f47809e"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_mounted_right_view.jpg",
+   "bytes": 2066332,
+   "git_blob_sha": "c300baab226c179076a34ff4a5cbeda2e9bd405c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66301125e5527ad1fc1ee23789067fd0a4d47e20727361a9a8ed20fff8f46047"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_multiplexer.jpg",
+   "bytes": 1835371,
+   "git_blob_sha": "74135e462efd3074c944b8c219c09bfb8551eeae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "389253ffde11b2d1b4a86c1f96bb965c288dcc222aabf70753d11876e0261883"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/garmin_gns_530_off.jpg",
+   "bytes": 2376788,
+   "git_blob_sha": "151652cf59e9f9e7ffe9739042dd8335d91be16f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ca87e3e1147649ba4b90a9eee22deea0d70cf35a3f3aafa1c46ae528243b21aa"
+  },
+  {
+   "path": "docs/assets/images/garmin-gns-530/hardware_mount.jpg",
+   "bytes": 2000312,
+   "git_blob_sha": "c6dd9419c55f8e4802e45a3c0cc47f6a52086ca5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "835f03fdc6c8f06963bc4628cae907e6ae1e7e2939bb9edcc7bf68fae71de21c"
+  },
+  {
+   "path": "docs/assets/images/hero.jpg",
+   "bytes": 1846528,
+   "git_blob_sha": "0bb5d32dde2c9171c3b285b2f3fb390988a14cc1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa93dbe84cc81b129064550270d90adf64b397c0c6d679076cd686cde41552f6"
+  },
+  {
+   "path": "docs/assets/images/highlight-avionics.jpg",
+   "bytes": 80275,
+   "git_blob_sha": "c67cc7de158719b415eeb1a17d12e6256ff7c995",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "408a7a3e0bd89e9d65fb1f54de7a13210d3019849a17d98b1fcf3dd887573124"
+  },
+  {
+   "path": "docs/assets/images/highlight-instrument-panel.jpg",
+   "bytes": 64376,
+   "git_blob_sha": "1f57e14b8a5d3e7cceba592f9de08fb586d43173",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4ea2775270db1a2cdb241cc6b76a50de7d792452dee6288ff4b4bed8051705b"
+  },
+  {
+   "path": "docs/assets/images/highlight-switch-panel.jpg",
+   "bytes": 40667,
+   "git_blob_sha": "97845bea75e857f539a5ac491a8d2723fdc3ba28",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5e2ad198aad427594d6de1bfb38214b74bb23c5ee936ec676b017621c74c7260"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/air_manager.jpg",
+   "bytes": 709330,
+   "git_blob_sha": "9925df80af2386247b6bebc033eaeec53fd2d5be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3c269ace52f8320c3a765ec4e794a506abda4a32596eadc8813e5a18f8c92fe"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/bezel_encoder.jpg",
+   "bytes": 2408957,
+   "git_blob_sha": "a1d7c18f15bf232063a8fb698e9391c33d662ac7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "39002efd2346aa84f3d19efb744b599d807d032963b61e338152995fc610881e"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/bezel_lcd.jpg",
+   "bytes": 2318876,
+   "git_blob_sha": "ec0f15d3624668fad28df0665eb6c023a8fc9b82",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "62c2e010b6b73647eb2e293ab3bd2cd5030d8d22390a7e5d001125bb89b63491"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/bezels_installed.jpg",
+   "bytes": 320070,
+   "git_blob_sha": "96f9c4a99774b4be89bf8eb5950bb0fd18e45f0c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4cbc6a1c75c901e66e3fbe5a7632d415b3af24f4b587caa41bfcc0eecf18e164"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/display_01.jpg",
+   "bytes": 3244038,
+   "git_blob_sha": "b62653d55aa96ddfd067d36a75127227003399c1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32cc7599cb6ef34e719898d3a5af95665f0c71d9e991ece034ec6ad8a38fc2c9"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/display_02.jpg",
+   "bytes": 2418810,
+   "git_blob_sha": "dc7fba7db260a26a2780941591b9b3d41bc75759",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aceb88542ded50aa737380be0d8c65f068dd1d892c2758a1a28a589eade2a93e"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/display_03.jpg",
+   "bytes": 3772866,
+   "git_blob_sha": "fe7183e287b57002e96e09ee5d0fc76005ac8ad2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ffe42db881136d4c7ceece0b60e4516ac01d2f02c71f12ec5ab6471ef85b171"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/display_04.jpg",
+   "bytes": 2523830,
+   "git_blob_sha": "9d16454f624bb9bcb479964a06f8c616124e5820",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7605b2c97a1b149bd60e666e84a092494d4221dd516676d1efe81536c4992c7c"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/display_05.jpg",
+   "bytes": 3288733,
+   "git_blob_sha": "0b2c3b39e35eab36783b8568e656859fa09f37be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31f155a580bbb508f70cca997b1575190d82d6859a2a754ad3201cb81795a16b"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/instrument_display.jpg",
+   "bytes": 4044543,
+   "git_blob_sha": "346a3ae83241a7ed3e149e6f1f10179dcb9c9695",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "14129dd1d9c5ed73b44d1acc466b3d99d0c108b93a6cf95cf5a9b2bb3b0550fa"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/instrument_panel.jpg",
+   "bytes": 2527574,
+   "git_blob_sha": "45522bebff52fee5eefecd2617819c53f34d90b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "941caffa7658908ec4515ab7b980e1809a3971b21dc8634d72892df026aeba17"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/instrument_panel_03.jpg",
+   "bytes": 3542883,
+   "git_blob_sha": "0ef29cb01955a08c269c999f71ba9e36335f6fc2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a2a21fbd69f96217a192f594b407776255ccab274a92fb673ded00c769ded22"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/instrument_panel_left_view.jpg",
+   "bytes": 3657301,
+   "git_blob_sha": "81b7c26834d3138b0fe11db157cf5772811ccb10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "709b3d49a53b134ada6d4c5460aa1d2d9e91fd7d01baa4b2d89f43a850bf0f8a"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_01.jpg",
+   "bytes": 3131882,
+   "git_blob_sha": "080f2cb7c3c2af4ca5a2fd59a6f96e47fe250f6e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0b6db0a4430577acc42dbd518924fcf353be8ae5c3dcf83c02b58d779f187ef"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_02.jpg",
+   "bytes": 2666064,
+   "git_blob_sha": "710935c0f200e0a8a61bce81e70f3148cbb30dad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e381f3996a89d14c84679411ae43c81a974b61f56512055a62b0546063ae44b6"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_03.jpg",
+   "bytes": 3446921,
+   "git_blob_sha": "aa12bb6dd9945f04b69b03c07dfac548883f501a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d5b73208ae13b098a95ae11c1f6ebd46c2c4b306e73c3d986b955e77b0da4d47"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attach_01.jpg",
+   "bytes": 2293601,
+   "git_blob_sha": "32276fd93c5bd61272143d9ffc2543bd868171ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c04caa720e2034ea16f231f08adcacce34335cb2186ede8adbe4681e62730138"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attach_02.jpg",
+   "bytes": 2983340,
+   "git_blob_sha": "b0ad2959d1ceacefc6e67c17394dc0b0886da41b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "afe17f5dc6611e1fdfd4b5ae8de978d49100b5bdf2cea383ed745cf0ff7732ac"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attach_03.jpg",
+   "bytes": 3543126,
+   "git_blob_sha": "bc48d46c30c83139c92dec213a0374b7f19f5337",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "23c7fcf71ea6734b9ef3243e1a6872988bfccb2395c6a4cea0956fa0fdcfac8b"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attach_04.jpg",
+   "bytes": 1948038,
+   "git_blob_sha": "1f0df3bf113579a70c263344d18b2b4bd71fde01",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "679625ac62d0a6069c21cde0f47a988475c579c19b986f9a5a1f010f2f3c03f9"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attached_01.jpg",
+   "bytes": 2400609,
+   "git_blob_sha": "9da4fbebebf1a8565de94fa73fbcdc3759051a4d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aaa9f347136bab8550a66e43c42fb37fa7c1eae03e9c4aa2d3ef7b2cc65f4e2a"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_attached_02.jpg",
+   "bytes": 3142834,
+   "git_blob_sha": "058b0c3422d2bf523e280437b269c2701423a36c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "81fa042870163b0ccf2deeee256d6f83d69ff1f6530cd296b0932c6afcce3c47"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_01.jpg",
+   "bytes": 3146715,
+   "git_blob_sha": "1320f3496a3ffeec05d5ca7bc3e02ebbb3b71260",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f4d169453de380201862a7987d58c61e90dfe8b74fdd8afb3b9b46267e3892ba"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_02.jpg",
+   "bytes": 3663888,
+   "git_blob_sha": "593d121801c8101e9fbc06aff15d6641bb0f419a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4e3d9c1263541eb3e0ee6b6dd6c972f5735946d7749aeda950373eb6035d9b45"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_03.jpg",
+   "bytes": 3627654,
+   "git_blob_sha": "50ede540555f17560fbbfd24cf297b6817e98b9d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c91e181f2a010b44647ec5cc41676ef0f68d6e65597c5fc159ea3d54cd227cb2"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_04.jpg",
+   "bytes": 3569625,
+   "git_blob_sha": "f41e2fcc02f25e7d135591f27f430fb6ba924ebf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a267db52c505f739c21c73a1fd3cec271c374cfbb7eb529c5dd094b54d6be5c6"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_05.jpg",
+   "bytes": 2977588,
+   "git_blob_sha": "d0952dbf15f139ef7c0f2c47247c22b448e9734c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "36cdf4e62f0aff3cc007736e9f05d72adfc09eaa29c7c229a3a295ae6d32baa5"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/panel_rear_06.jpg",
+   "bytes": 3508023,
+   "git_blob_sha": "90d6436d20cfe26735e80ede9f040b2314e1101a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dda74fd1b1df7c82ffa2ab73df62eeb6aa91826aa8ed6c99253781791ca31283"
+  },
+  {
+   "path": "docs/assets/images/instrument-panel/wiring_routing_01.jpg",
+   "bytes": 3563271,
+   "git_blob_sha": "f2604c3ba2c867a63960debf78143c9b09cacd57",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a9460ff39811b11a1c0ab8e6de2f0d1003cb4c028ee84dae9b14e2f0d277b8d"
+  },
+  {
+   "path": "docs/assets/images/key-switch/key_switch.jpg",
+   "bytes": 834919,
+   "git_blob_sha": "13c6b8f25d67a987bf9c25893202931dbd24e91b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fedab102911ff7eec1694057cd5178011ef60319b16525ee69ee7cf44e7a25bf"
+  },
+  {
+   "path": "docs/assets/images/key-switch/key_switch_animation.gif",
+   "bytes": 2817363,
+   "git_blob_sha": "1fbfe4e3b3c33793c1aa99ccd5e79a40082065b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "23a3afb8126ac2e8ffc0d75147503aecf9a2fe7351b137fa9738cd2014d3fc29"
+  },
+  {
+   "path": "docs/assets/images/key-switch/key_switch_mounted.jpg",
+   "bytes": 3009776,
+   "git_blob_sha": "7d0629cae288d9856a3ef6f896f6bb88f0200d63",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5247de668e9b07146ac5bf73031decf0db60d8684532c2e00ce2f641e948efea"
+  },
+  {
+   "path": "docs/assets/images/rudder-pedals/rudder_pedal_left.jpg",
+   "bytes": 3299583,
+   "git_blob_sha": "503315b20affe03bfb6a4bf78c65eaff81b78d20",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e55400ae11054066af7dbb3eb936eb7555513bd45588861a1aaf88fcc4084cbe"
+  },
+  {
+   "path": "docs/assets/images/rudder-pedals/rudder_pedal_rear.jpg",
+   "bytes": 1920376,
+   "git_blob_sha": "9703c7d35370ad45d900032d5380077b6d4d6666",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2622ad2619e3781247ce8cd3cce41b8e0c6f0ed79095b57a80788cae8dc7ec80"
+  },
+  {
+   "path": "docs/assets/images/rudder-pedals/rudder_pedal_right.jpg",
+   "bytes": 1636111,
+   "git_blob_sha": "2ea5fecf57a5ce6f09db7dad728d5c23336efd51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "78a909bdc747c9b628376d0950afd328ee3b89bfaf0366e4a235e79448a3e9bf"
+  },
+  {
+   "path": "docs/assets/images/rudder-pedals/rudder_pedals.jpg",
+   "bytes": 1873250,
+   "git_blob_sha": "5278a76cd3978e46d2d03459a72636cb82affa53",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3e304e321c088c4476ab3d36764a50987ff7195c0247d2e7e1deea641ca5f3d"
+  },
+  {
+   "path": "docs/assets/images/switch-panel/fuse_mount.jpg",
+   "bytes": 1698842,
+   "git_blob_sha": "2009f980a09bbd48233410ada14c4905f079a9d8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe2bbf4ff2c48ae365d46e7b4f81e8b3bee68d6e459bd549a920fe3298501a57"
+  },
+  {
+   "path": "docs/assets/images/switch-panel/fuses.jpg",
+   "bytes": 536938,
+   "git_blob_sha": "0d67ae020325e8884101e351bae5991f3f7fd066",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3846ec9b1c18d736e4257493bceeaa0f5cd939b519e28dee7ac92a06ae7ffd9"
+  },
+  {
+   "path": "docs/assets/images/switch-panel/switch_panel.jpg",
+   "bytes": 1735158,
+   "git_blob_sha": "1742aefee651713628acf6077abde0354c9828fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50e65bf8acd8a93e41312e633048ff2febcaabd0fc29c53e4fa0178378b44002"
+  },
+  {
+   "path": "docs/assets/images/thingiverse.png",
+   "bytes": 423,
+   "git_blob_sha": "5e69eb1b0092ee154684a1e16103d7b11ade4673",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50a656eddac964e96e5a6c6c3552cea8b1c47c55cc4156bd0e24d77d5fe1bd1a"
+  },
+  {
+   "path": "docs/assets/images/throttle-mixture-panel/rheostat_knobs.jpg",
+   "bytes": 3583132,
+   "git_blob_sha": "ed909509fb48b642666920cfdb5ed17670063475",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5f651a4ba6e556aff1ccf7ac67bf2320bca380af21ed732e71ee4d3e84287f1e"
+  },
+  {
+   "path": "docs/assets/images/throttle-mixture-panel/throttle_mixture_panel.jpg",
+   "bytes": 1650848,
+   "git_blob_sha": "3a842fbac8642057a4a169f4494d8b0bc3cd4fc0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a48a8b3032e37d6f63b6a504800b7847290ba9a53d39d772ebf783300b186a2"
+  },
+  {
+   "path": "docs/assets/images/trim-wheel/fuel_selector.jpg",
+   "bytes": 374898,
+   "git_blob_sha": "cc81e98b524163ef5cc4ee3a1bf47483f0eb1726",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bcd99e5a4c8dacc2e81e9022b56495ec533d7e5e72de2a6ae9e42bb1c3850e2e"
+  },
+  {
+   "path": "docs/assets/images/trim-wheel/trim_wheel_close.jpg",
+   "bytes": 1862895,
+   "git_blob_sha": "f65263dda80a86ed10f914b633ce5a1357bfea97",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "259d86655bf6c6c297d7b0669bbd227e8dd52dce673251ea49abb2b924a700c3"
+  },
+  {
+   "path": "docs/assets/images/trim-wheel/trim_wheel_column.jpg",
+   "bytes": 2585768,
+   "git_blob_sha": "cc32a739eda0c43b45886af23b62a669c825528f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a64c1143837944c9d64f121e3c32861b63354619d8ecbd862b9e9a91f270b21"
+  },
+  {
+   "path": "docs/assets/images/trim-wheel/trim_wheel_faceplate.jpg",
+   "bytes": 2527678,
+   "git_blob_sha": "11b45c037769066434904f72c88743ea25bf7762",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ff39c1d8435587bb87853160dcd2741cbc19d05975d82a1a87af17166154be7"
+  },
+  {
+   "path": "docs/assets/images/yoke-mount/yoke_mount.jpg",
+   "bytes": 2176361,
+   "git_blob_sha": "241bab42883f9270c645061c85d84d00ed1e69ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66f4ccafb4fb09b3eb1278f416548f9ee27747eb16241741f4b9b28594ff6779"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/button.svg",
+   "bytes": 38939,
+   "git_blob_sha": "73ed07fd8abd30a7a44f08e4c1c8aafddb00eba0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a366c4d3bd1958a56c1afc0e6bb8c42c31188dc9603b2dda7ccc5ee33a9ed325"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/electronics_mount.svg",
+   "bytes": 5343,
+   "git_blob_sha": "af4dc851246c9df2c0d5b59771db5ab0fb1c5a87",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55105df8da01d377ee3e1bb7dcd456b4cf6678f060454e8ea2b149fdc1c0e352"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/faceplate.svg",
+   "bytes": 87975,
+   "git_blob_sha": "f2d383a345753fc57d74c6704804e78813768804",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe86725c809e2d14c53401468454cc71aee0727c557799b834cb8bcac53ab791"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/hardware_mount.svg",
+   "bytes": 7901,
+   "git_blob_sha": "7e59b9c18681da9da93c49f82cb921a437d5c82c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d933d4448fc27088b7c8dfebe5fe2467e77cd7f72cbc4422b1b5177deb8eee3"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/left_frame_mount.svg",
+   "bytes": 2876,
+   "git_blob_sha": "58cf6f27cac5aa567fcdcfa7a854a209e0d99f55",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "408f4f6889a63ca15345511f867ba2dcc66ab797007ecac15d8880736154d95a"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/right_frame_mount.svg",
+   "bytes": 2847,
+   "git_blob_sha": "1a4e5bf00e524f113291c5acdf82c4c320047f33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef7ca8888a328f9b752329560f35ed6ccadf2f7bd2a7c26539bf732bba84296b"
+  },
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/spacer.svg",
+   "bytes": 7926,
+   "git_blob_sha": "8a78a58a15d865e6ba09ced69961acf176a7d4d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9d83c0fa58b1aa45e798fdfc1faa918945ef5cf4d8859be915b625f5fef0467"
+  },
+  {
+   "path": "docs/assets/svg/flap-control-panel/flap_faceplate.svg",
+   "bytes": 1934826,
+   "git_blob_sha": "0ea347c93c5fc3abe0e768cc2f856f23da0db3d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e6d8b838175c7b1fa2ed513657559af856703707d882618e124c0bb014f40aa5"
+  },
+  {
+   "path": "docs/assets/svg/flap-control-panel/flap_frame_left.svg",
+   "bytes": 4025,
+   "git_blob_sha": "a549549ee5ad7cd048bcca795a54c608b1117875",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8aaf7510d2317860c029e115ccaa094ca06b37bb591d7f5e2f68b54ceea95eef"
+  },
+  {
+   "path": "docs/assets/svg/flap-control-panel/flap_frame_right.svg",
+   "bytes": 3944,
+   "git_blob_sha": "457126cc58e9bd057dc04c94321f711951d11eff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27e202c905b958fa4a5ef5f690dc602942ee5ff9dacf8e2c21cad7e2169443dd"
+  },
+  {
+   "path": "docs/assets/svg/flap-control-panel/flap_panel.svg",
+   "bytes": 43214,
+   "git_blob_sha": "c8930ba94e36bc4e883c4e57cc3049ec5784fc32",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b63a06a2421bd0744befdf5ba50bdc7e87de2cd8f889f695165f3f5cdd327b78"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/button_medium_engrave.svg",
+   "bytes": 19538,
+   "git_blob_sha": "0779c65abf4d2ffcb2a7990d028be5d8c973459a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "51865cecb032e5f5141d56032a7a2a4dd6a762a3c6083de0201bd1b082f94184"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/button_medium_vertical_engrave.svg",
+   "bytes": 10883,
+   "git_blob_sha": "7f2db360361bcf18ac3e1d160044c8db86b84f91",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66189b2d386c60e7580920b704b3f5036408a4f18c4eae5636badb3aaaba6c24"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/button_small_engrave.svg",
+   "bytes": 31397,
+   "git_blob_sha": "46d4952cfda53beb5b494893c53df81b30e440db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "48f5ee81e319e59880d21d2402facc74fe5de50b1f98de8b8167a8767f52261c"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/button_zoom_engrave.svg",
+   "bytes": 14381,
+   "git_blob_sha": "66bae53d3bf53c84cb3c82db5b5b01eeca62263a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "331acd8ceeb07aed096f26d0b168f0d59a1004f634d271f0eba3472739422c4e"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/faceplate.svg",
+   "bytes": 105481,
+   "git_blob_sha": "33c1d1643f1912ffde6e551a39cb9bce55f889f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "155e324883694a032e324cd78eadac4743642a804a6929e35ae1fe0560bc7702"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/frame_mount_left.svg",
+   "bytes": 2221,
+   "git_blob_sha": "0f2adbfdb4858f71739bad8d9ad5e5c4c092cdcd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "936f21444a44fe742eb73279fba34191e9efc77ccbc8ef5c22e66a9787b23524"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/frame_mount_right.svg",
+   "bytes": 2201,
+   "git_blob_sha": "f2eeccac4ab5a0d974ef153a3c17d3f65b31892d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "02d763b29547bc1431c109c3ae4377be5fe0b4dce4a2dbb65251d4c6f2472f8a"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/hardware_mount.svg",
+   "bytes": 5568,
+   "git_blob_sha": "2a694be15361f42bfce5162d2f434eca855d9451",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa20f345058c835d8899ee2d19d21554d15b1132235e39ff0b126ab2add21913"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/knob_engrave.svg",
+   "bytes": 29685,
+   "git_blob_sha": "0208f9e0daeb13230090556fec5e646cf9ea45f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85d54692d2cb862200a3c50eeb0a6d0d71b1810559a98e1e4c1b3d1c398c122d"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/knob_volume_engrave.svg",
+   "bytes": 10696,
+   "git_blob_sha": "d453608bd2b3f251f7f44c43d763f8674c160936",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f8e3fbfe6eb7c8f56e7883ef37b3bbcfcf4e4d72ff4cea282b8ad4ceb237d04e"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/button_medium_engrave.svg",
+   "bytes": 19630,
+   "git_blob_sha": "6914733e25b6d60ae2f1a09a7604c237aa10d036",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "add5724dc91906f31f09d958d48eaf68ef3b4da7bcfa8e8b4d20d9685ce3add2"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/button_medium_vertical_engrave.svg",
+   "bytes": 10972,
+   "git_blob_sha": "7e43ca1b865b026d428fae6b587be8210e5bf820",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e75028b2d1aa85e3d844a43338fd8541f3eb3a99558cde8710d9b40ca85245b8"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/button_small_engrave.svg",
+   "bytes": 34943,
+   "git_blob_sha": "67b4a50fb163dabaa7502883510f9d5c73feecd0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9398a684e5776059d1b450523f33a302dc043fb3c7e76d0c06260484a0d9cb70"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/button_zoom_engrave.svg",
+   "bytes": 15183,
+   "git_blob_sha": "faf8045ec273563dd5c103467096b4502e0f2ab1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1b57f298ed337d7282573411b630420c4a5e5cc82341bbf84b00b7091b046291"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/electronics_mount.svg",
+   "bytes": 3973,
+   "git_blob_sha": "2de7fa4c6a45e1a4055d22714bba03f7fe0b80b3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28f26f9860ae4f2dea5772374b36aadd23f30ba273a4103caadbc41ecc1c2f43"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/faceplate.svg",
+   "bytes": 106171,
+   "git_blob_sha": "dbbb24a685b8caf5e00cafeaabbf492f8908258d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b24c4071399330d27e0823dff4f54559c2344792dc9bd019f70f5915afc1995"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/frame_mount_left.svg",
+   "bytes": 2891,
+   "git_blob_sha": "483e90c87aadac7aa7f9019449f17c5598a2b419",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "809a3a9fad13fce8b89a9b34e0a1b2614ffe1c1e1d08fc993ca047ce9bb4353e"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/frame_mount_right.svg",
+   "bytes": 2861,
+   "git_blob_sha": "4d2cdc6b1827ab5c61a10c46e6a9c8442e6aea1f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85dda17c85b8f6d6966cdea9ccbbe8601f320895b27e398a14b7131b00fe88bd"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/hardware_mount.svg",
+   "bytes": 6675,
+   "git_blob_sha": "45a89028d10bafbd0a05afa42bb6c8ce0456cd8f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6bfae00976a8a39f35dbf095218cec903c8daad25746cfcc7d34e314506bd29e"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/knob_engrave.svg",
+   "bytes": 29775,
+   "git_blob_sha": "66f587c45cb22b7d0de6541f0be1e897662f7510",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32fe1ec212f0733f5d7cb7c05d669bf5104b61530cc60ddcf1cf980686df0f4c"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/knob_volume_engrave.svg",
+   "bytes": 10376,
+   "git_blob_sha": "65386027e1aa49845b9829a7fef0f30d8dcbbe8b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ddc09f6d728d8e52002d21db116cb0ad0a80bcd5e3292f99888904840121b19f"
+  },
+  {
+   "path": "docs/assets/svg/switch-panel/fuse_button.svg",
+   "bytes": 11520,
+   "git_blob_sha": "879f8832d1310bff4806269642c8e569302036c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b8680959ef97caa00980b07de6d3c70269ac4be624e592abb6ed69e5e1e5f649"
+  },
+  {
+   "path": "docs/assets/svg/switch-panel/fuse_button_mount_right.svg",
+   "bytes": 5806,
+   "git_blob_sha": "95af2b97ef9b9da0cf328d99c248ba5f43badd7e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e0a60335cb519b3a325cacf0a597b58a4a2651af7666647a2e81dbeb60ab0244"
+  },
+  {
+   "path": "docs/assets/svg/switch-panel/fuse_button_mount_top.svg",
+   "bytes": 9732,
+   "git_blob_sha": "0c27b710a74c7e01de2b79059ab1c0dee03e7572",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50a3479764f3ef4a0952c062f718f6757b48eb4c35c5f2a1c5b5329c770de177"
+  },
+  {
+   "path": "docs/assets/svg/switch-panel/switch_panel.svg",
+   "bytes": 119383,
+   "git_blob_sha": "4dcad1e4e2faa3b249be9b2aa47b8d5a3a03dec2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86c76833718db4871990ca49e0f28dd4c452b9e93988b300749d17cad800205a"
+  },
+  {
+   "path": "docs/assets/svg/throttle-mixture-panel/throttle_mixture_panel.svg",
+   "bytes": 46104,
+   "git_blob_sha": "333028ca78c9c3bcb1ece5116e4153b331495620",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3a1765cb6e61ed0099759dccd40a3cef81568617ed1cb5ccdbbe834dc72baed4"
+  },
+  {
+   "path": "instrument_panel/images/instrument_panel_left_view.jpg",
+   "bytes": 3657301,
+   "git_blob_sha": "81b7c26834d3138b0fe11db157cf5772811ccb10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "709b3d49a53b134ada6d4c5460aa1d2d9e91fd7d01baa4b2d89f43a850bf0f8a"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/bendix_king_kt_76c.FCStd",
+   "bytes": 469076,
+   "git_blob_sha": "a75b463d26fee946c20fade50f7e2285e0748c14",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e15b4d32b80e4b00f5fa5e373a988906d2f719b6a538977d3ac7ccd8e09717b8"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/bezel.stl",
+   "bytes": 2484,
+   "git_blob_sha": "1426fb9b94c50fd11a17ed9b939277452e971d27",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "af9f23bee2c830cf79672383425fef2954dd44b27b69adc5af40cb836f1ff4e6"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/button.stl",
+   "bytes": 21084,
+   "git_blob_sha": "09b8516d7dc49884ca10c8059f0fc87595957423",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9050f7870a130c96db874d21ce75ef8555f7aa0105c91883c214afb030e30c6b"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/button.svg",
+   "bytes": 38939,
+   "git_blob_sha": "73ed07fd8abd30a7a44f08e4c1c8aafddb00eba0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a366c4d3bd1958a56c1afc0e6bb8c42c31188dc9603b2dda7ccc5ee33a9ed325"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/electronics_mount.svg",
+   "bytes": 5343,
+   "git_blob_sha": "af4dc851246c9df2c0d5b59771db5ab0fb1c5a87",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55105df8da01d377ee3e1bb7dcd456b4cf6678f060454e8ea2b149fdc1c0e352"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/faceplate.svg",
+   "bytes": 87975,
+   "git_blob_sha": "f2d383a345753fc57d74c6704804e78813768804",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe86725c809e2d14c53401468454cc71aee0727c557799b834cb8bcac53ab791"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/front_bracket.stl",
+   "bytes": 16584,
+   "git_blob_sha": "13450b4f345ded1167b92da339e1a5b83738fceb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b1adf798c27dec6505219a825d959f6134630ee9b97b440b0573da91499c7db2"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/hardware_mount.svg",
+   "bytes": 7901,
+   "git_blob_sha": "7e59b9c18681da9da93c49f82cb921a437d5c82c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d933d4448fc27088b7c8dfebe5fe2467e77cd7f72cbc4422b1b5177deb8eee3"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/left_frame_mount.svg",
+   "bytes": 2876,
+   "git_blob_sha": "58cf6f27cac5aa567fcdcfa7a854a209e0d99f55",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "408f4f6889a63ca15345511f867ba2dcc66ab797007ecac15d8880736154d95a"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/p-KT76C-zoom.jpg",
+   "bytes": 162277,
+   "git_blob_sha": "8622635856e8653d21ad2700a269eb79ada38535",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b27e171dc4014aee1c84e0e1133080751b03d831a6a4f2d711a72285829b3ad3"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/right_frame_mount.svg",
+   "bytes": 2847,
+   "git_blob_sha": "1a4e5bf00e524f113291c5acdf82c4c320047f33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef7ca8888a328f9b752329560f35ed6ccadf2f7bd2a7c26539bf732bba84296b"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/side_bracket.stl",
+   "bytes": 20684,
+   "git_blob_sha": "b167503be1f5079b251dd9180da8ed521e6938d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c97959bdd1cbfdcf8112df81c8b57ce3888b9066a3cb2cd3e4bf9e5a4163093"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/spacer.svg",
+   "bytes": 7926,
+   "git_blob_sha": "8a78a58a15d865e6ba09ced69961acf176a7d4d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9d83c0fa58b1aa45e798fdfc1faa918945ef5cf4d8859be915b625f5fef0467"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_medium.stl",
+   "bytes": 24284,
+   "git_blob_sha": "3b430707c963bd37df1e2962ee2821a809d7fb22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6dc80815137fa694a0bf67260c2b61c1fea406390055f14dba20d1268b2ce15f"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_medium_engrave.svg",
+   "bytes": 19538,
+   "git_blob_sha": "0779c65abf4d2ffcb2a7990d028be5d8c973459a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "51865cecb032e5f5141d56032a7a2a4dd6a762a3c6083de0201bd1b082f94184"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_medium_vertical.stl",
+   "bytes": 24284,
+   "git_blob_sha": "158ec1bc6c9d21a47aa482cec9c34f78457ab22d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "321ba5e93cf1237787479dd340d83247c9e20209c74cc3ff95cb81be532bfc2b"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_medium_vertical_engrave.svg",
+   "bytes": 10883,
+   "git_blob_sha": "7f2db360361bcf18ac3e1d160044c8db86b84f91",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "66189b2d386c60e7580920b704b3f5036408a4f18c4eae5636badb3aaaba6c24"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_small.stl",
+   "bytes": 26484,
+   "git_blob_sha": "41b97f4d13aa79d1940b620d6b620f4c7249e333",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d217ead7753e7aa47cd40def039a6217b9bde90321b12d36bee388dc921b73fb"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_small_engrave.svg",
+   "bytes": 31397,
+   "git_blob_sha": "46d4952cfda53beb5b494893c53df81b30e440db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "48f5ee81e319e59880d21d2402facc74fe5de50b1f98de8b8167a8767f52261c"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_zoom.stl",
+   "bytes": 57084,
+   "git_blob_sha": "0c11e84f484a701ae3f6e9634f14a8405303a339",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2996a7838f9e90dda17e9b8af368acc9fe1398243446e720a3f62442d803c27f"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/button_zoom_engrave.svg",
+   "bytes": 14381,
+   "git_blob_sha": "66bae53d3bf53c84cb3c82db5b5b01eeca62263a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "331acd8ceeb07aed096f26d0b168f0d59a1004f634d271f0eba3472739422c4e"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/display_bezel.stl",
+   "bytes": 10384,
+   "git_blob_sha": "2bf8edcedf70e6e70ecbea16fc7226e51a1762e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "386c8e717c46d10cb64a1c6f4c7cce93c8151c9922632ed0c0d02f51377a42f9"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/display_clip.FCStd",
+   "bytes": 14822,
+   "git_blob_sha": "8d0c63d9c9f6c413e70592195ffb8c313d64874b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d2d2b5eb0b6bdd24dffe68ae92b69c74918b9a9f6e02ce5d35b5e36b497efef0"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/display_clip.stl",
+   "bytes": 11084,
+   "git_blob_sha": "0c7711a19aaa812d77afbad97e0699a998ef7dbc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aba885ffd7e630ed86722e82dc93ef1c03f33d828aecb1405bd77e826a89aaf7"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/faceplate.svg",
+   "bytes": 105481,
+   "git_blob_sha": "33c1d1643f1912ffde6e551a39cb9bce55f889f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "155e324883694a032e324cd78eadac4743642a804a6929e35ae1fe0560bc7702"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/frame_mount_bracket.stl",
+   "bytes": 19084,
+   "git_blob_sha": "a6c5f6fd5a30911f614e158300f45e62fcea7a41",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "29b0df4c43bef607efe44ae3afe2e8983e8e5421a223e214e7e3c6e0fb8bf478"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/frame_mount_left.svg",
+   "bytes": 2221,
+   "git_blob_sha": "0f2adbfdb4858f71739bad8d9ad5e5c4c092cdcd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "936f21444a44fe742eb73279fba34191e9efc77ccbc8ef5c22e66a9787b23524"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/frame_mount_right.svg",
+   "bytes": 2201,
+   "git_blob_sha": "f2eeccac4ab5a0d974ef153a3c17d3f65b31892d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "02d763b29547bc1431c109c3ae4377be5fe0b4dce4a2dbb65251d4c6f2472f8a"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/garmin_430_photo.png",
+   "bytes": 2548300,
+   "git_blob_sha": "3c7616ee169bb86363e62eaf3a877f8523493b2c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10a53053641d000ed1ec287b83bc53bb8cd99c324b9ec68d53f250440bd3dfb3"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/garmin_gns_430.FCStd",
+   "bytes": 3324295,
+   "git_blob_sha": "ab51406586113ff6bcfd1363be23fc7eb61c22f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b09b1c76e0708928e6a3e960a7793e5c35dfec9657b8be60800d4d285055a823"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/hardware_mount.svg",
+   "bytes": 5568,
+   "git_blob_sha": "2a694be15361f42bfce5162d2f434eca855d9451",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fa20f345058c835d8899ee2d19d21554d15b1132235e39ff0b126ab2add21913"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob.FCStd",
+   "bytes": 2041504,
+   "git_blob_sha": "73d621f83c1c22f79cbefbb24c5d184d4c1ba659",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2efd25275ca4c6eb05fc67a030dc23c7f609d5a0652b0ea01b3e163772fd89b"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_engrave.svg",
+   "bytes": 29685,
+   "git_blob_sha": "0208f9e0daeb13230090556fec5e646cf9ea45f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85d54692d2cb862200a3c50eeb0a6d0d71b1810559a98e1e4c1b3d1c398c122d"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_inner.stl",
+   "bytes": 212584,
+   "git_blob_sha": "d612b1dee65146afb6e2777d72cea07c66979ffe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d42ce38e1fab92d5c61bc5913351b6fc0bfb88a38565a49bb804719c862d7a2"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_outer.stl",
+   "bytes": 351684,
+   "git_blob_sha": "3e90223bd9fc9bcb4031fdaa38dadbb6b06725a3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e96e78173394336de7eb8a608e1c6e84fdbd4d14b17969f7cd67a158b2f15636"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_volume.FCStd",
+   "bytes": 1364480,
+   "git_blob_sha": "63370bb99ac76197d1f7bd48d56c77d39f3cb6ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f2c9296981a1a7d44ba23ee5a377ce4b1ae01f0868ff7efdfc2cc27a3cf6220"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_volume.stl",
+   "bytes": 115884,
+   "git_blob_sha": "4808251d6a8215865562aeb86f108a5a34457514",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d78716b9f403ab3bd51f8c0b4c1b9bb28ebf8519929b5335302870eab252edc"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/knob_volume_engrave.svg",
+   "bytes": 10376,
+   "git_blob_sha": "65386027e1aa49845b9829a7fef0f30d8dcbbe8b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ddc09f6d728d8e52002d21db116cb0ad0a80bcd5e3292f99888904840121b19f"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/preview.stl",
+   "bytes": 208384,
+   "git_blob_sha": "a721d088484119c39e3a13ef734a3e22140ba8ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f00cf1dd9220495963887c3573b5aa0c9e66b77ddb8ea74e5ed61fa6d3ee8ad8"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_medium.stl",
+   "bytes": 24284,
+   "git_blob_sha": "3b430707c963bd37df1e2962ee2821a809d7fb22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6dc80815137fa694a0bf67260c2b61c1fea406390055f14dba20d1268b2ce15f"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_medium_engrave.svg",
+   "bytes": 19630,
+   "git_blob_sha": "6914733e25b6d60ae2f1a09a7604c237aa10d036",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "add5724dc91906f31f09d958d48eaf68ef3b4da7bcfa8e8b4d20d9685ce3add2"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_medium_vertical.stl",
+   "bytes": 24284,
+   "git_blob_sha": "158ec1bc6c9d21a47aa482cec9c34f78457ab22d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "321ba5e93cf1237787479dd340d83247c9e20209c74cc3ff95cb81be532bfc2b"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_medium_vertical_engrave.svg",
+   "bytes": 10972,
+   "git_blob_sha": "7e43ca1b865b026d428fae6b587be8210e5bf820",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e75028b2d1aa85e3d844a43338fd8541f3eb3a99558cde8710d9b40ca85245b8"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_small.stl",
+   "bytes": 26484,
+   "git_blob_sha": "41b97f4d13aa79d1940b620d6b620f4c7249e333",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d217ead7753e7aa47cd40def039a6217b9bde90321b12d36bee388dc921b73fb"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_small_engrave.svg",
+   "bytes": 34943,
+   "git_blob_sha": "67b4a50fb163dabaa7502883510f9d5c73feecd0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9398a684e5776059d1b450523f33a302dc043fb3c7e76d0c06260484a0d9cb70"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_zoom.stl",
+   "bytes": 61084,
+   "git_blob_sha": "39332867801ecec50ab03e9a3fbddf2239b95d6a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "75eb55b42e2f73c4b204eb3f279a007eda651402ae79893de8b3b7754debbf2e"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/button_zoom_engrave.svg",
+   "bytes": 15183,
+   "git_blob_sha": "faf8045ec273563dd5c103467096b4502e0f2ab1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1b57f298ed337d7282573411b630420c4a5e5cc82341bbf84b00b7091b046291"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/display_bezel.stl",
+   "bytes": 9684,
+   "git_blob_sha": "56e281e8569fef88d82dda896338a9f8d2e25790",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8ca8b3ab9904539864e9abec9218511bedceeee40f9bbd6fa29c524b1ee8768"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/display_electronics_mount_block.stl",
+   "bytes": 20684,
+   "git_blob_sha": "b2608e915060162def875b6607bd8ddb0c0fdff5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "13de321825ca694d51024b4a4028b5d9408aae748326b93be657b8836fe19739"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/display_mounting_clips.stl",
+   "bytes": 16684,
+   "git_blob_sha": "fb949a5922194e0c1c458872dcad09c812f19b03",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fb6b0b3a2beb2f526ff8ad67dd13708cfef3909e9a60e7cac3c68f3904841c21"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/electronics_mount.svg",
+   "bytes": 3973,
+   "git_blob_sha": "2de7fa4c6a45e1a4055d22714bba03f7fe0b80b3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "28f26f9860ae4f2dea5772374b36aadd23f30ba273a4103caadbc41ecc1c2f43"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/faceplate.svg",
+   "bytes": 106171,
+   "git_blob_sha": "dbbb24a685b8caf5e00cafeaabbf492f8908258d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b24c4071399330d27e0823dff4f54559c2344792dc9bd019f70f5915afc1995"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/frame_mount_left.svg",
+   "bytes": 2882,
+   "git_blob_sha": "66c94111184e97a6d4e2af81238cf67f49f0580b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27f97b99b504d8597deed6dc3244a45780c314f0e1e9f4036d28a705841a7434"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/frame_mount_right.svg",
+   "bytes": 2861,
+   "git_blob_sha": "4d2cdc6b1827ab5c61a10c46e6a9c8442e6aea1f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85dda17c85b8f6d6966cdea9ccbbe8601f320895b27e398a14b7131b00fe88bd"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/garmin_gns_530.FCStd",
+   "bytes": 1121226,
+   "git_blob_sha": "91dca8f39a47ab1b3000504dda57133a55a56125",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "626b6d7775c96e6d741534387359321790fe9a8aad3d83a5adb975bf85e46558"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/garmin_gns_530.jpg",
+   "bytes": 622717,
+   "git_blob_sha": "edeba204140d68c59fc9131b2306f7a2e976399e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a915b186e7de2261f647ccad828a472aeac4ac5588c267c2e065883026cbd02d"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/hardware_mount.svg",
+   "bytes": 6675,
+   "git_blob_sha": "45a89028d10bafbd0a05afa42bb6c8ce0456cd8f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6bfae00976a8a39f35dbf095218cec903c8daad25746cfcc7d34e314506bd29e"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob.FCStd",
+   "bytes": 2041504,
+   "git_blob_sha": "73d621f83c1c22f79cbefbb24c5d184d4c1ba659",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2efd25275ca4c6eb05fc67a030dc23c7f609d5a0652b0ea01b3e163772fd89b"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_engrave.svg",
+   "bytes": 29775,
+   "git_blob_sha": "66f587c45cb22b7d0de6541f0be1e897662f7510",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "32fe1ec212f0733f5d7cb7c05d669bf5104b61530cc60ddcf1cf980686df0f4c"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_inner.stl",
+   "bytes": 212584,
+   "git_blob_sha": "d612b1dee65146afb6e2777d72cea07c66979ffe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d42ce38e1fab92d5c61bc5913351b6fc0bfb88a38565a49bb804719c862d7a2"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_outer.stl",
+   "bytes": 351684,
+   "git_blob_sha": "3e90223bd9fc9bcb4031fdaa38dadbb6b06725a3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e96e78173394336de7eb8a608e1c6e84fdbd4d14b17969f7cd67a158b2f15636"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_volume.FCStd",
+   "bytes": 1364480,
+   "git_blob_sha": "63370bb99ac76197d1f7bd48d56c77d39f3cb6ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f2c9296981a1a7d44ba23ee5a377ce4b1ae01f0868ff7efdfc2cc27a3cf6220"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_volume.stl",
+   "bytes": 115884,
+   "git_blob_sha": "4808251d6a8215865562aeb86f108a5a34457514",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d78716b9f403ab3bd51f8c0b4c1b9bb28ebf8519929b5335302870eab252edc"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/knob_volume_engrave.svg",
+   "bytes": 10376,
+   "git_blob_sha": "65386027e1aa49845b9829a7fef0f30d8dcbbe8b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ddc09f6d728d8e52002d21db116cb0ad0a80bcd5e3292f99888904840121b19f"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/preview.stl",
+   "bytes": 311484,
+   "git_blob_sha": "4d7fc5285850cbc19da4fb9a1bccc5d6cf8e2cda",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55b67d9231f122de4086a96cfba97c47ca508dab0e913182c89742d7599e55e7"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_assembly.FCStd",
+   "bytes": 287461,
+   "git_blob_sha": "3cd70defc969714c9e816e08b09374ae488aa0f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "194940b6b5cd64ac1ebfb8d0dd1a9c0f69574493a1e3b6025b33f63ec4ff7971"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_assembly_preview.stl",
+   "bytes": 262784,
+   "git_blob_sha": "d01f6355b3ca994142be3e7992fee917cc0e9528",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6a5d76525bdf2527f421c20659973a53d4c3fc106add25548e39a14ecd74fe8e"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_faceplate.stl",
+   "bytes": 40684,
+   "git_blob_sha": "665fe570a80fc45ffe20ce58a0bfd63b23f15528",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2e4d6d1936d9222dd12ced84c60a4ddf1313f51d86ffd6682c44643ac3640edd"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_faceplate.svg",
+   "bytes": 1934826,
+   "git_blob_sha": "0ea347c93c5fc3abe0e768cc2f856f23da0db3d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e6d8b838175c7b1fa2ed513657559af856703707d882618e124c0bb014f40aa5"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_frame_left.stl",
+   "bytes": 41484,
+   "git_blob_sha": "6bc6f8fd5171e9d03dec03e7d1f20a0a6d708c35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "571c7e746f4aa1f8e651656831ba5f70cb21941e74f2e2ef3d5535f268230fcb"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_frame_left.svg",
+   "bytes": 4025,
+   "git_blob_sha": "a549549ee5ad7cd048bcca795a54c608b1117875",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8aaf7510d2317860c029e115ccaa094ca06b37bb591d7f5e2f68b54ceea95eef"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_frame_mounting_bracket.stl",
+   "bytes": 58484,
+   "git_blob_sha": "4f68a4a46459ab3dae493af47818bdf0d539ceab",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac0d71daed2eed4a2ffffdbe2c78bcd77078ec0cd36f88723cf50ab1297c5785"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_frame_right.stl",
+   "bytes": 36084,
+   "git_blob_sha": "8907e293e66cee40ce235854e56f7ac46d7a879a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dcea41077219e4eb7fa3d76c98e379a67fcfa0c39b52b73da0174406a4163f50"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_frame_right.svg",
+   "bytes": 3944,
+   "git_blob_sha": "457126cc58e9bd057dc04c94321f711951d11eff",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27e202c905b958fa4a5ef5f690dc602942ee5ff9dacf8e2c21cad7e2169443dd"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_handle.FCStd",
+   "bytes": 54242,
+   "git_blob_sha": "2a399383ee0cfc2e5ffc20f2a7a9a3fa5f31aae3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f47555c2efed5ecd66540328943c0960d37cb6955abca65a125e67d9c4f1a0f4"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_handle.stl",
+   "bytes": 28684,
+   "git_blob_sha": "f7c2a1748214c3a1f65e8c4e246fb99cd80f8911",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8d732f67345798f4dd5090c5ac40fe35c8b6cdcb6687b5388f7b655bda10c30"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_lever_mount.stl",
+   "bytes": 67984,
+   "git_blob_sha": "8fa928213368e2ec46d9a491406d6ca9eddb665e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3584eb8d48b0ac495d648b9de1a4e89ba1987efb3fdf1590be1f8c7ce2b3c77"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_panel.svg",
+   "bytes": 43214,
+   "git_blob_sha": "c8930ba94e36bc4e883c4e57cc3049ec5784fc32",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b63a06a2421bd0744befdf5ba50bdc7e87de2cd8f889f695165f3f5cdd327b78"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_position_indicator.stl",
+   "bytes": 15884,
+   "git_blob_sha": "ac1598580ec1e047e07e7ea7baab98cf510450be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1e79befda3daa81698568a670a5757b202302939a956548fdeb6a2765f01a108"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_annunciator.FCStd",
+   "bytes": 91026,
+   "git_blob_sha": "9e892213c938fe8170a9bfab436634bc3b1be3db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "636ab59cf7244a35f42327adf1f8294e218173a3670167ac4197c3802c8761b4"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_annunciator.stl",
+   "bytes": 61584,
+   "git_blob_sha": "73d7d9cd5b0c668e75d7ffd82b19cb4c96ce2b37",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9cc06862aeffefa800517e7e17054ff1643449709d0fec4ae2a28975af2a1178"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_clock_button.FCStd",
+   "bytes": 7133,
+   "git_blob_sha": "18458de94e46a20c4614aa1d3111fbda95b24c11",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "169fc6220327942faa819de4e83288f722845c646b3ac86a912b5e0cd172ab7a"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_clock_button.stl",
+   "bytes": 23484,
+   "git_blob_sha": "b3fbaca7552afc7b16cf355aad0c7052da8b0350",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f568bf58d7e2178530ee524bc66cff9f552c7a74ef8866d9c4e6f48ec0983ffb"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large.FCStd",
+   "bytes": 155920,
+   "git_blob_sha": "f62c7eb9a1f32ce20c0b80f76ada230deb022aaf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0c1f26595aacf8b1e626a6eb5fed22156dfa54be7aacdadd6d28da28fc960df"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large.stl",
+   "bytes": 159884,
+   "git_blob_sha": "948c9e2525b98eda8a49621b07e747bab238a094",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1e58d781bb7b684d295e058b34f3c0f14194a6b30d7f18b47a6fd3704b27b066"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large_attitude.stl",
+   "bytes": 160484,
+   "git_blob_sha": "833502bef2cd50e98bb2386a58332cce70e0aceb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b50d834cd8cd02c48027aee53273f1558a9621a549a16f257c229262eb6e6613"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large_dual_encoder.stl",
+   "bytes": 134684,
+   "git_blob_sha": "0133a015535a70dcdd2cc93827fb767ed543f157",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "07cdbb007ff63b6295bcd3d12a18a4e9e193120410ba09528cd0dffa619cb71d"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large_router_guide.FCStd",
+   "bytes": 32540,
+   "git_blob_sha": "9784948f2fd887be3e9e67f14f5547aecfbeb323",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "443e45e0e651acada7ab869b3ef273ff7f2903761bc2e0fde22a94bb1c569d7f"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large_router_guide.stl",
+   "bytes": 99184,
+   "git_blob_sha": "25e2c8bb1048569a129e745124d29305ccfcedf2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ed96ef843935401b4c94c847920cfe6ef93fc2de69019d5cce918c4f1f9e6d51"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_large_single_encoder.stl",
+   "bytes": 147084,
+   "git_blob_sha": "f405bf095a9882635a82fde1aed3a32776e9f793",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f2ebae6752f2e9108da8b8f05c1594744d48b7bf324c40134917d8cccf50fe36"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_small.FCStd",
+   "bytes": 120674,
+   "git_blob_sha": "de058f74259e4b75aef7e350768d3f274411afd7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0483d5ce10822f1a34a3a60b74ab08fa8e3eedfc5fad5975a0a36d40dbcbfa67"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_small.stl",
+   "bytes": 143084,
+   "git_blob_sha": "c49338d906c5e7a1712864af166fdd723e388ba8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1217bb43f7b2f272314018bf52afbdbf99df50c9f24af27d3a2b50468f6d3c8"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_small_clock.stl",
+   "bytes": 144784,
+   "git_blob_sha": "a7ef9d47343facd673d99b34d9e46f1914a52ac5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5956abd8605a6dd1a7938ec380a7f06f107b22220f9ac1e103ed05ef3ca7fdf0"
+  },
+  {
+   "path": "parts/instrument-panel/bezel_small_egt.stl",
+   "bytes": 147384,
+   "git_blob_sha": "181c2fe36eb2da5b2c800b77e2449bdbe7373096",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb218df40ba4edb62aa8e5de76c8715f66c1a389390821155e077a22da2c9c96"
+  },
+  {
+   "path": "parts/key-switch/key_switch.FCStd",
+   "bytes": 48123,
+   "git_blob_sha": "0ad7f946f4cc33b3947abe0bfd7ca5567700a8ae",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8face884c8e66f84d494bb3cdd19b2ae18cbb10b2ffb214543f76a4d2305d639"
+  },
+  {
+   "path": "parts/key-switch/key_switch.stl",
+   "bytes": 40584,
+   "git_blob_sha": "58e82107f8c5123e1bceca3f0d079b5f3f9f2814",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2f665e3d5411a9e9ccb5da2ff0723d91744608d543c8d5dbd6a488ce9ca3af35"
+  },
+  {
+   "path": "parts/rudder-pedals/rudder_pedal_left.stl",
+   "bytes": 110284,
+   "git_blob_sha": "dd251c0083b8ccb8a1a648a19df903ba6d07d119",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a5268a1ad1ca7fb33302bdd13baa36cd5ac595a4c6810e1ee0eb77c0dbbbe1dc"
+  },
+  {
+   "path": "parts/rudder-pedals/rudder_pedal_right.stl",
+   "bytes": 110284,
+   "git_blob_sha": "ebce395c02be215868f0df070e615ac6b173d08e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3941d8cafa306913bcdd9a6b53e376dec4c202de44e55972f4c6200fcf94c8f"
+  },
+  {
+   "path": "parts/rudder-pedals/rudder_pedals.FCStd",
+   "bytes": 308757,
+   "git_blob_sha": "8d749f4c5963873c298a265de35bd6620aad0586",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72472089fb89df0a05419dfb9e1f41a742c61608840423f02d22191faaa44000"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button.FCStd",
+   "bytes": 17723,
+   "git_blob_sha": "93849361c58affae540904410fe5b6e9b792649b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cc4cbb2986ee08dd5e199d8bddd795a34cab8f01384e5a94b9cf4f23b592da99"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button.stl",
+   "bytes": 54084,
+   "git_blob_sha": "50882672da4d26488dad7e55e0e0d4da6392bb69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "267e073f3301d3f81c300b8a8ad70bd853a81c900af29db74c7c645d023c1ac6"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button.svg",
+   "bytes": 11520,
+   "git_blob_sha": "879f8832d1310bff4806269642c8e569302036c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b8680959ef97caa00980b07de6d3c70269ac4be624e592abb6ed69e5e1e5f649"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button_guide.stl",
+   "bytes": 1484,
+   "git_blob_sha": "397db5ef3bc2a85f647a7084be539c3967efc3e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "07f20651e90a0fb69bb54785dfb215430059d5bb57f6812650bb43259c41f4bd"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button_mount_right.svg",
+   "bytes": 5806,
+   "git_blob_sha": "95af2b97ef9b9da0cf328d99c248ba5f43badd7e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e0a60335cb519b3a325cacf0a597b58a4a2651af7666647a2e81dbeb60ab0244"
+  },
+  {
+   "path": "parts/switch-panel/fuse_button_mount_top.svg",
+   "bytes": 9732,
+   "git_blob_sha": "0c27b710a74c7e01de2b79059ab1c0dee03e7572",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50a3479764f3ef4a0952c062f718f6757b48eb4c35c5f2a1c5b5329c770de177"
+  },
+  {
+   "path": "parts/switch-panel/switch_panel.svg",
+   "bytes": 119383,
+   "git_blob_sha": "4dcad1e4e2faa3b249be9b2aa47b8d5a3a03dec2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "86c76833718db4871990ca49e0f28dd4c452b9e93988b300749d17cad800205a"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/README.md",
+   "bytes": 2879,
+   "git_blob_sha": "db355e94cf7dd31500493136777084c6e415cee8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6e7025fff3b0604a3623f92148d93668c1de9de76258728afad663e4eef6557c"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/cable_clamp.FCStd",
+   "bytes": 46223,
+   "git_blob_sha": "c2def1e3928cf31ed7a496e2f37e7a829e0f2008",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b9b1d5e490dfe9f6db73d78e4efeadce542266d725b735a81a42b23b1749e898"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/cable_clamp.stl",
+   "bytes": 34484,
+   "git_blob_sha": "f16ef1bc39c458ffdc8cd52f1a240ddd52d2806f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f8b11ebf3f42fa2101da90e9d8a65fe18751b4b7ade55dd17179409152c35b04"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/mixture_button.stl",
+   "bytes": 35884,
+   "git_blob_sha": "1aa8e857564b350fadbad39cee4e51ba7c614bc5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "129ac63c6e271483e79b5146c451923e225a78674ef0512016c4446a1bb83526"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/mixture_knob.FCStd",
+   "bytes": 54922,
+   "git_blob_sha": "8794dfe0fc3d7004ccf42951f5579425d1010fc6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2cb4565be8798ddbdc3be27ced665566d05ef5cfeb30b84358e00bea78236834"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/mixture_knob.stl",
+   "bytes": 219084,
+   "git_blob_sha": "64a4ee6684d0f6384f6f5cbde15c1c5b733ce48a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a54209866da999a5842b66e5fc34882b435c507066444ae0300040d53fa9c2c9"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/mixture_knob_preview.stl",
+   "bytes": 254884,
+   "git_blob_sha": "1f61b93f270e23620271b8f3bb86bc64298e5756",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c2e05cdce3ef5cccc1322ddd5276806c3e1f482b9e4e84c8d54bb3513229404"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/rheostat_knob_inner.stl",
+   "bytes": 86984,
+   "git_blob_sha": "091f56268172fad3e1172b290ecf8770737af54b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "97211b92e4d37683ff213378497a4d4445dcefef8272b5a8face303f4aa1f558"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/rheostat_knob_outer.stl",
+   "bytes": 65984,
+   "git_blob_sha": "272a5e86c9460d1b8a7af425b3e385ce57a08c17",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ecffc16e5b8c4c88f8f37826333382e5b9b054a61a42140f7d0197b73d8b15e1"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/rheostat_knobs.FCStd",
+   "bytes": 120870,
+   "git_blob_sha": "840cb13a00cf0a6e73eabf88007766385d6124d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d647c4ad07b5d7317984025b4d01a67664a667f924491fa71b5c07e717ffc628"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/static_air_knob.stl",
+   "bytes": 35584,
+   "git_blob_sha": "ea5ff19550605b85f5f3887de779be11924442b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f7fdcac5ddc7e8565a8f75c2e0e94f3c8701a80810208d8160ae60996e20fa16"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/statis_air_knob.FCStd",
+   "bytes": 5732,
+   "git_blob_sha": "018e56e822dfc44a1d14919d8c498fc591b1f6d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9ec71fce00b1d839b283f90c9cc7c81837fe12dbdf1c4c239e72dbb9b42e698"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/throttle_knob.FCStd",
+   "bytes": 9292,
+   "git_blob_sha": "205926331feb5bcffa174ae22f30b5114aaf8561",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4fb1d1ae363ec2f4f1ad7d7a7e6e5ed911c92db833eceed93ad9d9e295860407"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/throttle_knob.stl",
+   "bytes": 91784,
+   "git_blob_sha": "3cf253bacdfb4ec5bb23f1ea5ba7edf6a54439d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0eaa2d06a6e552f0530144ea1c975aaeec9449c06d815b697ad4b284c4fb4e0e"
+  },
+  {
+   "path": "parts/throttle-mixture-panel/throttle_mixture_panel.svg",
+   "bytes": 46104,
+   "git_blob_sha": "333028ca78c9c3bcb1ece5116e4153b331495620",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3a1765cb6e61ed0099759dccd40a3cef81568617ed1cb5ccdbbe834dc72baed4"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [
+  {
+   "path": "docs/assets/svg/bendix-king-kt76c/faceplate.svg",
+   "reason": "docs copy of the faceplate engraving a manufacturer name",
+   "git_blob_sha": "f2d383a345753fc57d74c6704804e78813768804",
+   "sha256": "fe86725c809e2d14c53401468454cc71aee0727c557799b834cb8bcac53ab791"
+  },
+  {
+   "path": "docs/assets/svg/flap-control-panel/flap_faceplate.svg",
+   "reason": "docs copy of the same embedded raster",
+   "git_blob_sha": "0ea347c93c5fc3abe0e768cc2f856f23da0db3d3",
+   "sha256": "e6d8b838175c7b1fa2ed513657559af856703707d882618e124c0bb014f40aa5"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-430/faceplate.svg",
+   "reason": "docs copy of the logo-bearing faceplate",
+   "git_blob_sha": "33c1d1643f1912ffde6e551a39cb9bce55f889f2",
+   "sha256": "155e324883694a032e324cd78eadac4743642a804a6929e35ae1fe0560bc7702"
+  },
+  {
+   "path": "docs/assets/svg/garmin-gns-530/faceplate.svg",
+   "reason": "docs copy of the logo-bearing faceplate",
+   "git_blob_sha": "dbbb24a685b8caf5e00cafeaabbf492f8908258d",
+   "sha256": "8b24c4071399330d27e0823dff4f54559c2344792dc9bd019f70f5915afc1995"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/faceplate.svg",
+   "reason": "engraves a manufacturer name; sanitized copy in source/laser-files/",
+   "git_blob_sha": "f2d383a345753fc57d74c6704804e78813768804",
+   "sha256": "fe86725c809e2d14c53401468454cc71aee0727c557799b834cb8bcac53ab791"
+  },
+  {
+   "path": "parts/avionics/bendix-king-kt-76c/p-KT76C-zoom.jpg",
+   "reason": "manufacturer product photo (not the author's work)",
+   "git_blob_sha": "8622635856e8653d21ad2700a269eb79ada38535",
+   "sha256": "b27e171dc4014aee1c84e0e1133080751b03d831a6a4f2d711a72285829b3ad3"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/faceplate.svg",
+   "reason": "contains a manufacturer logo layer + reference photo links; sanitized copy in source/laser-files/",
+   "git_blob_sha": "33c1d1643f1912ffde6e551a39cb9bce55f889f2",
+   "sha256": "155e324883694a032e324cd78eadac4743642a804a6929e35ae1fe0560bc7702"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-430/garmin_430_photo.png",
+   "reason": "manufacturer product photo (not the author's work; not covered by the repo licence)",
+   "git_blob_sha": "3c7616ee169bb86363e62eaf3a877f8523493b2c",
+   "sha256": "10a53053641d000ed1ec287b83bc53bb8cd99c324b9ec68d53f250440bd3dfb3"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/faceplate.svg",
+   "reason": "contains a manufacturer logo layer; sanitized copy in source/laser-files/",
+   "git_blob_sha": "dbbb24a685b8caf5e00cafeaabbf492f8908258d",
+   "sha256": "8b24c4071399330d27e0823dff4f54559c2344792dc9bd019f70f5915afc1995"
+  },
+  {
+   "path": "parts/avionics/garmin-gns-530/garmin_gns_530.jpg",
+   "reason": "manufacturer product photo (not the author's work)",
+   "git_blob_sha": "edeba204140d68c59fc9131b2306f7a2e976399e",
+   "sha256": "a915b186e7de2261f647ccad828a472aeac4ac5588c267c2e065883026cbd02d"
+  },
+  {
+   "path": "parts/flap-control-panel/flap_faceplate.svg",
+   "reason": "embeds a 1236x1600 raster of unknown provenance (flap lever assembly is not in this build)",
+   "git_blob_sha": "0ea347c93c5fc3abe0e768cc2f856f23da0db3d3",
+   "sha256": "e6d8b838175c7b1fa2ed513657559af856703707d882618e124c0bb014f40aa5"
+  }
+ ],
+ "files_in_mirror": 295
+}
