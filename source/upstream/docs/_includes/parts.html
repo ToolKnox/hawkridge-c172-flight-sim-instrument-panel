@@ -1,0 +1,25 @@
+{% assign component = page.url | split:"/" | last %}
+<table>
+    <thead><tr><th>Component</th><th>Quantity</th><th>Source</th></tr></thead>
+    <tbody>
+    {% for part in site.data.parts[component] %}
+    <tr>
+        <td>{{part.component}}{% if part.notes %}<br><small>{{part.notes | markdownify}}</small>{% endif %}</td>
+        <td>{{part.quantity}}</td>
+        <td>
+            {% if part.source %}
+              <small>({{part.source}})</small>
+            {% endif %}
+            {% if part.link %}
+            <a href="{{part.link}}">{{part.part}}</a>
+            {% else %}
+            {{part.part}}
+            {% endif %}
+        </td>
+    </tr>
+    {% endfor %}
+    </tbody>
+</table>
+
+<p class="notice--info "><strong>Note </strong> The Amazon and Ebay links above are <a href="/links">affiliate links</a> and help me pretend that my hobbies are self-sustaining.</p>
+

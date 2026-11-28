@@ -1,0 +1,79 @@
+# Site settings
+locale: "en-US"
+title: Cessna 172 Flight Simulator Panel
+title_separator: "-"
+name: &name "Allan Glen"
+email: allan@allanglen.com
+description: >-
+  Design files, 3d models, wiring diagrams, and code artifacts for building a Cessna 172 Skyhawk flight simulator panel.
+url: "https://cessna172sim.allanglen.com"
+baseurl: ""
+github_username:  allanglen
+repository: allanglen/c172-flight-sim-panel
+
+search                   : false
+search_full_content      : false
+
+# Access image assets via cloudinary when deployed to Github pages (uses cloudinary auto-upload)
+image_assets_absolute_path: "https://res.cloudinary.com/allanglen/image/upload/f_auto,q_auto,w_2048,h_2048,c_limit/cessna172sim/images/"
+
+# Theme (see https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/)
+remote_theme: "mmistakes/minimal-mistakes@4.9.0"
+
+# Plugins
+plugins:
+  - jekyll-sitemap
+
+# Conversion
+markdown: kramdown
+highlighter: rouge
+
+# Markdown processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Collections
+collections:
+  docs:
+    output: true
+    permalink: /:collection/:path/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+  - scope:
+      path: "assets/images"
+    values:
+      image: true
+  - scope:
+      path: ""
+      type: "docs"
+    values:
+      layout: single
+      toc: true
+      toc_label: Contents
+      header:
+        overlay_image: /assets/images/hero.jpg
+        overlay_filter: 0.1
+        show_overlay_excerpt: false
+      sidebar:
+        nav: "docs"
+
+# Files
+include:
+  - _pages
+
+# Site Author
+author:
+  name             : *name
+  github           : "allanglen"
