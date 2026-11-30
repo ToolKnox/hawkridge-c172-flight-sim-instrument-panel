@@ -141,6 +141,7 @@ Use 22 AWG stranded wire. Label both ends of every wire with its multiplexer and
 ## Bill of Material and build guide (PDF)
 
 - **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-c172-flight-sim-instrument-panel/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=c172-flight-sim-instrument-panel)
 - [Bill of Material (PDF)](docs/C172-Style%20Desk%20Flight%20Sim%20Instrument%20Panel%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/C172-Style%20Desk%20Flight%20Sim%20Instrument%20Panel%20-%20remix%20-%20Build%20Guide.pdf)
 
